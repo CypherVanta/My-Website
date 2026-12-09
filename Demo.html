@@ -1,0 +1,2177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Akash Badigera | Premium Personal Tutoring</title>
+
+<meta name="description" content="Akash Badigera Personal Tutoring - Personalized education, quality learning and affordable academic support. Admissions open.">
+
+<meta name="theme-color" content="#101d35">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<style>
+
+/* =====================================
+   ROOT & GLOBAL STYLES
+===================================== */
+
+:root {
+    --navy: #101d35;
+    --navy-light: #1c3151;
+    --blue: #294363;
+    --gold: #d9b66f;
+    --gold-dark: #b18b49;
+    --cream: #faf8f3;
+    --light: #f5f7fa;
+    --white: #ffffff;
+    --text: #26344b;
+    --muted: #7a8495;
+    --border: #e6e9ef;
+    --shadow: 0 15px 45px rgba(16,29,53,0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+button, input {
+    font-family: inherit;
+}
+
+a {
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: auto;
+}
+
+.section-padding {
+    padding: 100px 0;
+}
+
+.gold {
+    color: var(--gold);
+}
+
+/* =====================================
+   REUSABLE BUTTONS
+===================================== */
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+    padding: 15px 28px;
+    border-radius: 5px;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 800;
+    border: 1px solid var(--gold);
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.btn:hover {
+    background: #ebcc91;
+    border-color: #ebcc91;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px #d9b66f35;
+}
+
+.btn-dark {
+    background: var(--navy);
+    color: white;
+    border-color: var(--navy);
+}
+
+.btn-dark:hover {
+    background: var(--blue);
+    border-color: var(--blue);
+}
+
+.btn-arrow {
+    font-size: 19px;
+    transition: .3s;
+}
+
+.btn:hover .btn-arrow {
+    transform: translateX(5px);
+}
+
+/* =====================================
+   SECTION HEADINGS
+===================================== */
+
+.section-heading {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 55px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--gold-dark);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 13px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.2;
+    color: var(--navy);
+}
+
+.section-heading p {
+    margin-top: 13px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(16,29,53,.97);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 3px 20px #00000015;
+}
+
+.nav-wrapper {
+    width: min(1200px, 92%);
+    min-height: 82px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #e2e7ef;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-links .nav-apply {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 11px 20px;
+    border-radius: 4px;
+}
+
+.nav-links .nav-apply:hover {
+    background: white;
+    color: var(--navy);
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+    padding: 5px;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 670px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(10,22,43,.97) 0%,
+            rgba(16,29,53,.89) 45%,
+            rgba(16,29,53,.38) 100%
+        ),
+        url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=2000&q=85');
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border: 1px solid #d9b66f30;
+    border-radius: 50%;
+    right: -180px;
+    bottom: -210px;
+}
+
+.hero-content {
+    width: min(1160px, 90%);
+    margin: auto;
+    position: relative;
+    z-index: 2;
+    padding: 90px 0;
+    animation: fadeUp .9s ease both;
+}
+
+.hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero-tag::before {
+    content: "";
+    width: 35px;
+    height: 2px;
+    background: var(--gold);
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    color: white;
+    font-size: clamp(43px, 6.5vw, 72px);
+    line-height: 1.15;
+    max-width: 760px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-description {
+    max-width: 590px;
+    color: #d5ddeb;
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 25px 0 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+    border-color: #ffffff65;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--navy);
+    border-color: white;
+}
+
+.hero-note {
+    margin-top: 55px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #c8d1df;
+    font-size: 12px;
+}
+
+.hero-note span {
+    color: var(--gold);
+    font-size: 18px;
+}
+
+/* =====================================
+   WHY CHOOSE US
+===================================== */
+
+.features-section {
+    background: var(--white);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.feature-card {
+    padding: 35px 23px;
+    background: var(--light);
+    border-radius: 8px;
+    border-bottom: 3px solid var(--gold);
+    transition: .3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+.feature-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f3ead7;
+    color: var(--gold-dark);
+    border-radius: 50%;
+    font-size: 26px;
+    margin-bottom: 22px;
+}
+
+.feature-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* =====================================
+   TUTOR PROFILE
+===================================== */
+
+.tutor-section {
+    background: var(--cream);
+}
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    align-items: center;
+    gap: 85px;
+}
+
+.profile-visual {
+    position: relative;
+}
+
+.profile-frame {
+    min-height: 530px;
+    border-radius: 8px;
+    background:
+        radial-gradient(circle at 75% 15%, #3b5575, transparent 38%),
+        linear-gradient(145deg, #101d35, #203958);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 25px 55px #101d3520;
+}
+
+.profile-frame::before {
+    content: "";
+    position: absolute;
+    inset: 18px;
+    border: 1px solid #d9b66f75;
+}
+
+.profile-frame::after {
+    content: "AB";
+    position: absolute;
+    bottom: -90px;
+    right: -20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 270px;
+    color: #ffffff08;
+    pointer-events: none;
+}
+
+.profile-monogram {
+    width: 175px;
+    height: 175px;
+    border: 2px solid var(--gold);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #e3c78f;
+    font-family: 'Playfair Display', serif;
+    font-size: 65px;
+    background: #ffffff08;
+    position: relative;
+    z-index: 1;
+}
+
+.profile-name {
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+    z-index: 1;
+}
+
+.profile-name span {
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.profile-name h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    margin-top: 10px;
+}
+
+.profile-caption {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 22px;
+}
+
+.profile-caption div {
+    width: 38px;
+    height: 2px;
+    background: var(--gold);
+}
+
+.profile-caption p {
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.profile-content .eyebrow {
+    margin-bottom: 15px;
+}
+
+.profile-content h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: clamp(34px, 4vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 23px;
+}
+
+.profile-content h2 span {
+    color: var(--gold-dark);
+}
+
+.profile-divider {
+    width: 65px;
+    height: 3px;
+    background: var(--gold);
+    margin-bottom: 25px;
+}
+
+.profile-content h3 {
+    font-size: 19px;
+    line-height: 1.5;
+    color: var(--blue);
+    margin-bottom: 20px;
+}
+
+.profile-content > p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+}
+
+.profile-highlights {
+    display: grid;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.highlight {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.highlight-number {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #f1e8d7;
+    color: var(--gold-dark);
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+}
+
+.highlight strong {
+    display: block;
+    color: var(--navy);
+    font-size: 14px;
+}
+
+.highlight small {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+.profile-content .btn {
+    margin-top: 5px;
+}
+
+/* =====================================
+   SUBJECTS
+===================================== */
+
+.subject-section {
+    background: var(--white);
+}
+
+.subject-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.subject-card {
+    position: relative;
+    display: block;
+    background: white;
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.subject-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.subject-card:has(input:checked) {
+    border: 2px solid var(--gold-dark);
+    background: #fcfaf5;
+    padding: 27px;
+}
+
+.subject-card input {
+    position: absolute;
+    top: 22px;
+    right: 22px;
+    width: 19px;
+    height: 19px;
+    accent-color: var(--gold-dark);
+    cursor: pointer;
+}
+
+.subject-icon {
+    font-size: 32px;
+    color: var(--gold-dark);
+    margin-bottom: 15px;
+}
+
+.subject-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.subject-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.subject-price {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 6px 11px;
+    border-radius: 4px;
+    background: #f5f0e5;
+    color: #96743c;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.subject-info {
+    text-align: center;
+    margin-top: 30px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* =====================================
+   ADMISSION SECTION
+===================================== */
+
+.admission-section {
+    background: var(--light);
+}
+
+.admission-layout {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 25px;
+    align-items: stretch;
+}
+
+.admission-info {
+    background: var(--navy);
+    color: white;
+    border-radius: 12px;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    position: relative;
+}
+
+.admission-info::after {
+    content: "AB";
+    position: absolute;
+    right: -25px;
+    bottom: -55px;
+    font-family: 'Playfair Display', serif;
+    font-size: 180px;
+    color: #ffffff08;
+}
+
+.admission-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 31px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.admission-info p {
+    font-size: 13px;
+    color: #c4cfdd;
+    line-height: 1.9;
+}
+
+.admission-points {
+    display: grid;
+    gap: 18px;
+    margin-top: 35px;
+    position: relative;
+    z-index: 1;
+}
+
+.admission-point {
+    display: flex;
+    gap: 12px;
+    font-size: 13px;
+    color: #e3e9f0;
+}
+
+.admission-point span {
+    color: var(--gold);
+}
+
+.form-card {
+    background: white;
+    padding: 38px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.form-card h3 {
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    margin-bottom: 6px;
+}
+
+.form-subtitle {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 24px;
+}
+
+.form-label {
+    display: block;
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 700;
+    margin: 17px 0 7px;
+}
+
+.form-input {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #dce1e9;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    color: var(--text);
+    transition: .2s;
+}
+
+.form-input:focus {
+    border-color: var(--gold-dark);
+    box-shadow: 0 0 0 3px #d9b66f20;
+}
+
+.form-input::placeholder {
+    color: #a0a8b5;
+}
+
+/* FEE SUMMARY */
+
+.fee-summary {
+    background: var(--navy);
+    color: white;
+    padding: 24px;
+    border-radius: 8px;
+    margin: 27px 0 22px;
+}
+
+.fee-summary h4 {
+    font-size: 15px;
+    margin-bottom: 17px;
+}
+
+.fee-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin: 9px 0;
+    color: #d2dbe7;
+}
+
+.fee-row strong {
+    color: white;
+}
+
+.fee-divider {
+    height: 1px;
+    background: #ffffff30;
+    margin: 17px 0;
+}
+
+.fee-total-label {
+    font-size: 13px;
+}
+
+.fee-total {
+    color: var(--gold);
+    font-size: 33px;
+    font-weight: 800;
+    margin-top: 3px;
+}
+
+.submit-btn {
+    width: 100%;
+    font-size: 14px;
+    padding: 16px;
+}
+
+.submit-btn:disabled {
+    opacity: .6;
+    cursor: wait;
+    transform: none;
+}
+
+#status {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 13px;
+    min-height: 20px;
+}
+
+.privacy-note {
+    color: var(--muted);
+    font-size: 11px;
+    text-align: center;
+    margin-top: 14px;
+}
+
+/* =====================================
+   CLOSING SECTION
+===================================== */
+
+.closing-section {
+    background:
+        linear-gradient(135deg, #101d35, #263d5b);
+    text-align: center;
+    padding: 90px 20px;
+    color: white;
+}
+
+.closing-section .eyebrow {
+    color: var(--gold);
+}
+
+.closing-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 47px);
+    color: var(--gold);
+    margin-bottom: 17px;
+}
+
+.closing-section p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #d5ddec;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    background: #091326;
+    color: #aeb9ca;
+    padding: 42px 20px 25px;
+    text-align: center;
+}
+
+.footer-logo {
+    color: white;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 7px;
+}
+
+.footer-logo span {
+    color: var(--gold);
+}
+
+footer p {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.footer-line {
+    max-width: 850px;
+    height: 1px;
+    background: #ffffff17;
+    margin: 25px auto 20px;
+}
+
+footer .copyright {
+    color: #7e8b9f;
+    font-size: 11px;
+}
+
+/* =====================================
+   ANIMATIONS
+===================================== */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media(max-width: 950px) {
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .profile-grid {
+        gap: 45px;
+    }
+
+    .profile-frame {
+        min-height: 450px;
+    }
+
+    .admission-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .admission-info {
+        min-height: 300px;
+    }
+}
+
+@media(max-width: 760px) {
+
+    .section-padding {
+        padding: 75px 0;
+    }
+
+    .nav-wrapper {
+        min-height: 72px;
+        position: relative;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: -4.35%;
+        width: 108.7%;
+        padding: 20px 6%;
+        background: var(--navy);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        box-shadow: 0 10px 20px #0002;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 13px 0;
+        border-bottom: 1px solid #ffffff15;
+    }
+
+    .nav-links .nav-apply {
+        text-align: center;
+        margin-top: 12px;
+        padding: 12px;
+    }
+
+    .hero {
+        min-height: 600px;
+        background-position: 65% center;
+    }
+
+    .hero-content {
+        padding: 75px 0;
+    }
+
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-visual {
+        max-width: 520px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .profile-content {
+        max-width: 650px;
+        margin: auto;
+    }
+
+    .subject-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 500px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .hero {
+        min-height: 570px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .hero-note {
+        margin-top: 35px;
+    }
+
+    .features-grid {
+        gap: 12px;
+    }
+
+    .feature-card {
+        padding: 23px 15px;
+    }
+
+    .feature-card h3 {
+        font-size: 14px;
+    }
+
+    .feature-card p {
+        font-size: 12px;
+    }
+
+    .feature-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 22px;
+    }
+
+    .profile-frame {
+        min-height: 350px;
+    }
+
+    .profile-monogram {
+        width: 135px;
+        height: 135px;
+        font-size: 48px;
+    }
+
+    .profile-name h3 {
+        font-size: 24px;
+    }
+
+    .profile-content h2 {
+        font-size: 36px;
+    }
+
+    .subject-grid {
+        gap: 11px;
+    }
+
+    .subject-card {
+        padding: 18px 14px;
+    }
+
+    .subject-card:has(input:checked) {
+        padding: 17px 13px;
+    }
+
+    .subject-card input {
+        top: 16px;
+        right: 13px;
+    }
+
+    .subject-icon {
+        font-size: 27px;
+    }
+
+    .subject-card h3 {
+        font-size: 14px;
+    }
+
+    .subject-card p {
+        font-size: 11px;
+    }
+
+    .subject-price {
+        font-size: 10px;
+    }
+
+    .form-card {
+        padding: 24px 18px;
+    }
+
+    .admission-info {
+        padding: 30px 23px;
+    }
+
+    .fee-summary {
+        padding: 20px;
+    }
+
+    .closing-section {
+        padding: 70px 20px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =====================================
+     NAVIGATION
+===================================== -->
+
+<header>
+
+    <div class="nav-wrapper">
+
+        <a href="#home" class="logo">
+            AKASH <span>BADIGERA</span>
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="navLinks"
+        >
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+
+            <a href="#home">Home</a>
+            <a href="#about">Why Choose Us</a>
+            <a href="#akash">About Me</a>
+            <a href="#subjects">Subjects</a>
+
+            <a href="#admission" class="nav-apply">
+                Apply Now →
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================
+     HERO
+===================================== -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="hero-tag">
+            PERSONAL TUTORING • ADMISSIONS OPEN
+        </div>
+
+        <h1>
+            Unlock Your Potential.
+            <span>Build Your Future.</span>
+        </h1>
+
+        <p class="hero-description">
+            Quality education and personalized learning
+            designed to help students build confidence,
+            strengthen their knowledge and achieve
+            academic success.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#subjects" class="btn">
+                Explore Subjects
+                <span class="btn-arrow">→</span>
+            </a>
+
+            <a href="#akash" class="btn btn-outline">
+                Meet Your Tutor
+            </a>
+
+        </div>
+
+        <div class="hero-note">
+            <span>✦</span>
+            Personalized Learning. Meaningful Progress.
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     WHY CHOOSE US
+===================================== -->
+
+<section class="features-section section-padding" id="about">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">THE DIFFERENCE</span>
+
+            <h2>Why Choose Us?</h2>
+
+            <p>
+                A learning experience focused on understanding,
+                personal attention and academic development.
+            </p>
+
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+
+                <div class="feature-icon">📚</div>
+
+                <h3>Quality Learning</h3>
+
+                <p>
+                    Focused learning designed to build
+                    strong subject knowledge.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">🎯</div>
+
+                <h3>Student Focused</h3>
+
+                <p>
+                    Learning approaches that consider
+                    individual student needs.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">₹</div>
+
+                <h3>Affordable Fees</h3>
+
+                <p>
+                    Accessible learning at just
+                    ₹600 per subject.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">🏆</div>
+
+                <h3>Academic Growth</h3>
+
+                <p>
+                    Encouraging confidence, curiosity
+                    and continuous improvement.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     ABOUT AKASH
+===================================== -->
+
+<section class="tutor-section section-padding" id="akash">
+
+    <div class="container">
+
+        <div class="profile-grid">
+
+            <div class="profile-visual">
+
+                <div class="profile-frame">
+
+                    <div class="profile-monogram">
+                        AB
+                    </div>
+
+                    <div class="profile-name">
+
+                        <span>PERSONAL TUTOR</span>
+
+                        <h3>Akash Badigera</h3>
+
+                    </div>
+
+                </div>
+
+                <div class="profile-caption">
+
+                    <div></div>
+
+                    <p>Dedicated to Student Success</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="profile-content">
+
+                <span class="eyebrow">
+                    THE PERSON BEHIND THE LEARNING
+                </span>
+
+                <h2>
+                    Meet Your Tutor,
+                    <span>Akash Badigera.</span>
+                </h2>
+
+                <div class="profile-divider"></div>
+
+                <h3>
+                    Education with Purpose.
+                    Learning with Confidence.
+                </h3>
+
+                <p>
+                    Welcome! I'm Akash Badigera, a dedicated
+                    personal tutor committed to making learning
+                    meaningful, accessible and engaging for students.
+                </p>
+
+                <p>
+                    I believe that every student learns differently.
+                    My approach focuses on clear explanations,
+                    understanding fundamental concepts and
+                    encouraging students to develop confidence
+                    in their academic journey.
+                </p>
+
+                <p>
+                    My aim is to create a supportive learning
+                    environment where students feel comfortable
+                    asking questions, exploring ideas and improving
+                    their knowledge.
+                </p>
+
+
+                <div class="profile-highlights">
+
+                    <div class="highlight">
+
+                        <div class="highlight-number">01</div>
+
+                        <div>
+                            <strong>Personal Attention</strong>
+                            <small>
+                                Learning focused on individual student needs.
+                            </small>
+                        </div>
+
+                    </div>
+
+                    <div class="highlight">
+
+                        <div class="highlight-number">02</div>
+
+                        <div>
+                            <strong>Concept Clarity</strong>
+                            <small>
+                                Building strong foundations through
+                                clear explanations.
+                            </small>
+                        </div>
+
+                    </div>
+
+                    <div class="highlight">
+
+                        <div class="highlight-number">03</div>
+
+                        <div>
+                            <strong>Continuous Improvement</strong>
+                            <small>
+                                Encouraging confidence and
+                                academic development.
+                            </small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <a href="#admission" class="btn btn-dark">
+                    Begin Your Learning Journey
+                    <span class="btn-arrow">→</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     SUBJECT SELECTION
+===================================== -->
+
+<section class="subject-section section-padding" id="subjects">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">WHAT YOU CAN LEARN</span>
+
+            <h2>Explore Our Subjects</h2>
+
+            <p>
+                Choose the subjects you want to study
+                and start your learning journey.
+            </p>
+
+        </div>
+
+
+        <div class="subject-grid">
+
+            <label class="subject-card">
+
+                <input type="checkbox"
+                       name="subject"
+                       value="Mathematics"
+                       form="admissionForm">
+
+                <div class="subject-icon">∑</div>
+
+                <h3>Mathematics</h3>
+
+                <p>Strengthen logical and problem-solving skills.</p>
+
+                <span class="subject-price">₹600 / Subject</span>
+
+            </label>
+
+
+            <label class="subject-card">
+
+                <input type="checkbox"
+                       name="subject"
+                       value="Science"
+                       form="admissionForm">
+
+                <div class="subject-icon">⚛</div>
+
+                <h3>Science</h3>
+
+                <p>Understand scientific concepts and principles.</p>
+
+                <span class="subject-price">₹600 / Subject</span>
+
+            </label>
+
+
+            <label class="subject-card">
+
+                <input type="checkbox"
+                       name="subject"
+                       value="English"
+                       form="admissionForm">
+
+                <div class="subject-icon">A+</div>
+
+                <h3>English</h3>
+
+                <p>Improve language, grammar and communication.</p>
+
+                <span class="subject-price">₹600 / Subject</span>
+
+            </label>
+
+
+            <label class="subject-card">
+
+                <input type="checkbox"
+                       name="subject"
+                       value="Social Studies"
+                       form="admissionForm">
+
+                <div class="subject-icon">🌍</div>
+
+                <h3>Social Studies</h3>
+
+                <p>Explore history, geography and society.</p>
+
+                <span class="subject-price">₹600 / Subject</span>
+
+            </label>
+
+
+            <label class="subject-card">
+
+                <input type="checkbox"
+                       name="subject"
+                       value="Kannada"
+                       form="admissionForm">
+
+                <div class="subject-icon">ಕ</div>
+
+                <h3>Kannada</h3>
+
+                <p>Develop Kannada language knowledge.</p>
+
+                <span class="subject-price">₹600 / Subject</span>
+
+            </label>
+
+
+            <label class="subject-card">
+
+                <input type="checkbox"
+                       name="subject"
+                       value="Hindi"
+                       form="admissionForm">
+
+                <div class="subject-icon">अ</div>
+
+                <h3>Hindi</h3>
+
+                <p>Build Hindi reading and writing skills.</p>
+
+                <span class="subject-price">₹600 / Subject</span>
+
+            </label>
+
+        </div>
+
+
+        <p class="subject-info">
+            ✦ Select multiple subjects. Your total fee
+            will be calculated automatically.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     ADMISSION
+===================================== -->
+
+<section class="admission-section section-padding" id="admission">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="eyebrow">TAKE THE FIRST STEP</span>
+
+            <h2>Student Admission</h2>
+
+            <p>
+                Start your academic journey with
+                Akash Badigera Personal Tutoring.
+            </p>
+
+        </div>
+
+
+        <div class="admission-layout">
+
+
+            <div class="admission-info">
+
+                <div>
+
+                    <span class="eyebrow">
+                        YOUR FUTURE STARTS HERE
+                    </span>
+
+                    <h3>
+                        Invest in Your Learning.
+                        Build Your Future.
+                    </h3>
+
+                    <p>
+                        Take the first step towards better
+                        understanding, greater confidence
+                        and meaningful academic progress.
+                    </p>
+
+                </div>
+
+
+                <div class="admission-points">
+
+                    <div class="admission-point">
+                        <span>✦</span>
+                        Personalized learning approach
+                    </div>
+
+                    <div class="admission-point">
+                        <span>✦</span>
+                        Affordable subject fees
+                    </div>
+
+                    <div class="admission-point">
+                        <span>✦</span>
+                        Student-focused education
+                    </div>
+
+                    <div class="admission-point">
+                        <span>✦</span>
+                        Simple admission process
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-card">
+
+                <h3>Apply for Admission</h3>
+
+                <p class="form-subtitle">
+                    Please enter your details below.
+                </p>
+
+
+                <form id="admissionForm">
+
+                    <label class="form-label" for="name">
+                        Full Name
+                    </label>
+
+                    <input
+                        class="form-input"
+                        type="text"
+                        id="name"
+                        name="student_name"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        maxlength="100"
+                        required
+                    >
+
+
+                    <label class="form-label" for="email">
+                        Email Address
+                    </label>
+
+                    <input
+                        class="form-input"
+                        type="email"
+                        id="email"
+                        name="student_email"
+                        placeholder="Enter your email address"
+                        autocomplete="email"
+                        maxlength="150"
+                        required
+                    >
+
+
+                    <label class="form-label" for="phone">
+                        Phone Number
+                    </label>
+
+                    <input
+                        class="form-input"
+                        type="tel"
+                        id="phone"
+                        name="student_phone"
+                        placeholder="Enter your phone number"
+                        autocomplete="tel"
+                        pattern="[0-9+\-\s]{7,15}"
+                        maxlength="15"
+                        required
+                    >
+
+
+                    <!-- FEE SUMMARY -->
+
+                    <div class="fee-summary">
+
+                        <h4>Application Fee Summary</h4>
+
+                        <div class="fee-row">
+
+                            <span>Selected Subjects</span>
+
+                            <strong id="count">0</strong>
+
+                        </div>
+
+                        <div class="fee-row">
+
+                            <span>Price Per Subject</span>
+
+                            <strong>₹600</strong>
+
+                        </div>
+
+                        <div class="fee-divider"></div>
+
+                        <div class="fee-total-label">
+                            Total Amount
+                        </div>
+
+                        <div class="fee-total">
+                            ₹<span id="total">0</span>
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        class="btn submit-btn"
+                        id="submitBtn"
+                        type="submit"
+                    >
+                        Submit Application
+                        <span class="btn-arrow">→</span>
+                    </button>
+
+
+                    <p
+                        id="status"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+                    <p class="privacy-note">
+                        Your information will be used
+                        to process your admission enquiry.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     CLOSING CALL TO ACTION
+===================================== -->
+
+<section class="closing-section">
+
+    <span class="eyebrow">
+        YOUR LEARNING JOURNEY BEGINS HERE
+    </span>
+
+    <h2>Learn Today. Lead Tomorrow.</h2>
+
+    <p>
+        At Akash Badigera Personal Tutoring,
+        our goal is to make education accessible,
+        engaging and effective. Every student
+        deserves an opportunity to learn and succeed.
+    </p>
+
+    <a href="#admission" class="btn">
+        Apply Now
+        <span class="btn-arrow">→</span>
+    </a>
+
+</section>
+
+
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer>
+
+    <div class="footer-logo">
+        AKASH <span>BADIGERA</span>
+    </div>
+
+    <p>
+        Personal Tutoring & Academic Learning
+    </p>
+
+    <div class="footer-line"></div>
+
+    <p class="copyright">
+        © <span id="year"></span> Akash Badigera.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- =====================================
+     JAVASCRIPT
+===================================== -->
+
+<script>
+
+/* =====================================
+   EMAILJS CONFIGURATION
+===================================== */
+
+// Your existing EmailJS credentials
+
+const EMAILJS_PUBLIC_KEY = "OseCJ8Ki5IGFD9utC";
+
+const EMAILJS_SERVICE_ID = "service_f2vde6b";
+
+const EMAILJS_TEMPLATE_ID = "template_000z9hz";
+
+
+/* =====================================
+   INITIALIZE EMAILJS
+===================================== */
+
+emailjs.init({
+    publicKey: EMAILJS_PUBLIC_KEY
+});
+
+
+/* =====================================
+   MOBILE NAVIGATION
+===================================== */
+
+const menuToggle = document.getElementById("menuToggle");
+
+const navLinks = document.getElementById("navLinks");
+
+
+menuToggle.addEventListener("click", function() {
+
+    const isOpen = navLinks.classList.toggle("active");
+
+    menuToggle.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+    );
+
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+
+});
+
+
+/* Close menu when a navigation link is clicked */
+
+navLinks.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("active");
+
+        menuToggle.textContent = "☰";
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+        menuToggle.setAttribute(
+            "aria-label",
+            "Open navigation menu"
+        );
+
+    });
+
+});
+
+
+/* =====================================
+   SUBJECT SELECTION
+===================================== */
+
+const subjectBoxes = document.querySelectorAll(
+    'input[name="subject"]'
+);
+
+const countElement = document.getElementById("count");
+
+const totalElement = document.getElementById("total");
+
+const PRICE_PER_SUBJECT = 600;
+
+
+/* Get selected subjects */
+
+function getSelectedSubjects() {
+
+    return [...subjectBoxes]
+        .filter(box => box.checked)
+        .map(box => box.value);
+
+}
+
+
+/* Calculate fees */
+
+function updateFee() {
+
+    const selected = getSelectedSubjects();
+
+    const count = selected.length;
+
+    const total = count * PRICE_PER_SUBJECT;
+
+    countElement.textContent = count;
+
+    totalElement.textContent =
+        total.toLocaleString("en-IN");
+
+}
+
+
+/* Listen for checkbox changes */
+
+subjectBoxes.forEach(box => {
+
+    box.addEventListener("change", updateFee);
+
+});
+
+
+/* =====================================
+   ADMISSION FORM
+===================================== */
+
+const admissionForm = document.getElementById("admissionForm");
+
+const submitButton = document.getElementById("submitBtn");
+
+const statusMessage = document.getElementById("status");
+
+
+/* Submit application */
+
+admissionForm.addEventListener("submit", async function(event) {
+
+    event.preventDefault();
+
+
+    /* Get selected subjects */
+
+    const selected = getSelectedSubjects();
+
+
+    /* Validate subject selection */
+
+    if (selected.length === 0) {
+
+        statusMessage.style.color = "#c0392b";
+
+        statusMessage.textContent =
+            "Please select at least one subject before applying.";
+
+        document.getElementById("subjects").scrollIntoView({
+            behavior: "smooth"
+        });
+
+        return;
+
+    }
+
+
+    /* Get student information */
+
+    const name = document.getElementById("name").value.trim();
+
+    const email = document.getElementById("email").value.trim();
+
+    const phone = document.getElementById("phone").value.trim();
+
+
+    /* Calculate total */
+
+    const total = selected.length * PRICE_PER_SUBJECT;
+
+
+    /* Prepare EmailJS parameters */
+
+    const params = {
+
+        student_name: name,
+
+        student_email: email,
+
+        student_phone: phone,
+
+        subjects: selected.join(", "),
+
+        subject_count: selected.length,
+
+        total_fee: total,
+
+        application_time: new Date().toLocaleString("en-IN")
+
+    };
+
+
+    /* Disable submit button */
+
+    submitButton.disabled = true;
+
+    submitButton.textContent = "Submitting Application...";
+
+    statusMessage.textContent = "";
+
+
+    try {
+
+        /* Send application email */
+
+        await emailjs.send(
+            EMAILJS_SERVICE_ID,
+            EMAILJS_TEMPLATE_ID,
+            params
+        );
+
+
+        /* Success message */
+
+        statusMessage.style.color = "#218838";
+
+        statusMessage.textContent =
+            "Application submitted successfully! Thank you. Akash will contact you soon.";
+
+
+        /* Reset admission form */
+
+        admissionForm.reset();
+
+
+        /* Reset selected subjects and fees */
+
+        updateFee();
+
+        statusMessage.scrollIntoView({
+            behavior: "smooth",
+            block: "nearest"
+        });
+
+    }
+
+    catch(error) {
+
+        console.error("EmailJS Error:", error);
+
+        statusMessage.style.color = "#c0392b";
+
+        statusMessage.textContent =
+            "Unable to submit your application. Please try again later.";
+
+    }
+
+    finally {
+
+        /* Enable submit button */
+
+        submitButton.disabled = false;
+
+        submitButton.innerHTML =
+            'Submit Application <span class="btn-arrow">→</span>';
+
+    }
+
+});
+
+
+/* =====================================
+   AUTOMATIC COPYRIGHT YEAR
+===================================== */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+/* =====================================
+   INITIALIZE FEE SUMMARY
+===================================== */
+
+updateFee();
+
+</script>
+
+</body>
+</html>
