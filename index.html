@@ -6,7 +6,7 @@
 
 <title>Akash Badigera | Premium Personal Tutoring</title>
 
-<meta name="description" content="Akash Badigera Personal Tutoring - Personalized education, quality learning and affordable academic support. Admissions open.">
+<meta name="description" content="Akash Badigera Personal Tutoring - Personalized education for school and PUC students, quality learning and affordable academic support. Admissions open.">
 
 <meta name="theme-color" content="#101d35">
 
@@ -592,10 +592,50 @@ header {
     background: var(--white);
 }
 
+/* Category heading (School / PUC) */
+
+.subject-category {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 0 0 24px;
+}
+
+.subject-category:not(:first-of-type) {
+    margin-top: 55px;
+}
+
+.subject-category h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: var(--navy);
+    white-space: nowrap;
+}
+
+.subject-category small {
+    color: var(--gold-dark);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.subject-category::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+}
+
 .subject-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
+}
+
+.subject-grid.four-col {
+    grid-template-columns: repeat(4, 1fr);
 }
 
 .subject-card {
@@ -619,6 +659,11 @@ header {
     border: 2px solid var(--gold-dark);
     background: #fcfaf5;
     padding: 27px;
+}
+
+.subject-card:focus-within {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
 }
 
 .subject-card input {
@@ -661,7 +706,7 @@ header {
 
 .subject-info {
     text-align: center;
-    margin-top: 30px;
+    margin-top: 40px;
     color: var(--muted);
     font-size: 13px;
 }
@@ -785,6 +830,22 @@ header {
     color: #a0a8b5;
 }
 
+.form-select {
+    appearance: none;
+    -webkit-appearance: none;
+    background-color: white;
+    background-image:
+        linear-gradient(45deg, transparent 50%, var(--gold-dark) 50%),
+        linear-gradient(135deg, var(--gold-dark) 50%, transparent 50%);
+    background-position:
+        calc(100% - 20px) 50%,
+        calc(100% - 14px) 50%;
+    background-size: 6px 6px, 6px 6px;
+    background-repeat: no-repeat;
+    padding-right: 40px;
+    cursor: pointer;
+}
+
 /* FEE SUMMARY */
 
 .fee-summary {
@@ -803,6 +864,7 @@ header {
 .fee-row {
     display: flex;
     justify-content: space-between;
+    gap: 15px;
     font-size: 13px;
     margin: 9px 0;
     color: #d2dbe7;
@@ -810,6 +872,18 @@ header {
 
 .fee-row strong {
     color: white;
+}
+
+.fee-chosen {
+    margin: 4px 0 2px;
+    font-size: 12px;
+    color: #aebbd0;
+    line-height: 1.7;
+}
+
+.fee-chosen strong {
+    color: var(--gold);
+    font-weight: 700;
 }
 
 .fee-divider {
@@ -927,6 +1001,126 @@ footer .copyright {
 }
 
 /* =====================================
+   CONTACT POPUP
+===================================== */
+
+.contact-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(9,19,38,.72);
+    backdrop-filter: blur(5px);
+}
+
+.contact-modal.open {
+    display: flex;
+    animation: fadeIn .25s ease both;
+}
+
+.contact-dialog {
+    position: relative;
+    width: min(420px, 100%);
+    background: white;
+    border-radius: 14px;
+    padding: 38px 30px 30px;
+    box-shadow: 0 30px 70px #00000040;
+    animation: fadeUp .3s ease both;
+}
+
+.contact-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+    background: var(--light);
+    color: var(--navy);
+    font-size: 17px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.contact-close:hover {
+    background: #f1e8d7;
+}
+
+.contact-dialog h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+.contact-sub {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 24px;
+}
+
+.contact-options {
+    display: grid;
+    gap: 12px;
+}
+
+.contact-option {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 17px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--navy);
+    transition: .25s ease;
+}
+
+.contact-option:hover {
+    border-color: var(--gold);
+    background: #fcfaf5;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.contact-option-icon {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #f3ead7;
+    font-size: 21px;
+}
+
+.contact-option strong {
+    display: block;
+    font-size: 15px;
+}
+
+.contact-option small {
+    display: block;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.contact-option-arrow {
+    margin-left: auto;
+    color: var(--gold-dark);
+    font-size: 18px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+/* =====================================
    ANIMATIONS
 ===================================== */
 
@@ -965,6 +1159,10 @@ footer .copyright {
 
     .admission-info {
         min-height: 300px;
+    }
+
+    .subject-grid.four-col {
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
@@ -1112,7 +1310,21 @@ footer .copyright {
         font-size: 36px;
     }
 
-    .subject-grid {
+    .subject-category {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .subject-category h3 {
+        font-size: 20px;
+    }
+
+    .subject-category::after {
+        display: none;
+    }
+
+    .subject-grid,
+    .subject-grid.four-col {
         gap: 11px;
     }
 
@@ -1237,9 +1449,9 @@ footer .copyright {
 
         <p class="hero-description">
             Quality education and personalized learning
-            designed to help students build confidence,
-            strengthen their knowledge and achieve
-            academic success.
+            designed to help school and PUC students build
+            confidence, strengthen their knowledge and
+            achieve academic success.
         </p>
 
         <div class="hero-buttons">
@@ -1471,10 +1683,14 @@ footer .copyright {
 
                 </div>
 
-                <a href="#admission" class="btn btn-dark">
-                    Begin Your Learning Journey
+                <!-- Opens the contact popup (Call / WhatsApp / Email) -->
+                <button type="button"
+                        class="btn btn-dark"
+                        id="contactBtn"
+                        aria-haspopup="dialog">
+                    Talk with Your Tutor
                     <span class="btn-arrow">→</span>
-                </a>
+                </button>
 
             </div>
 
@@ -1506,6 +1722,13 @@ footer .copyright {
 
         </div>
 
+
+        <!-- ---------- SCHOOL SUBJECTS ---------- -->
+
+        <div class="subject-category">
+            <h3>School Subjects</h3>
+            <small>Core Curriculum</small>
+        </div>
 
         <div class="subject-grid">
 
@@ -1611,6 +1834,125 @@ footer .copyright {
                 <h3>Hindi</h3>
 
                 <p>Build Hindi reading and writing skills.</p>
+
+                <span class="subject-price">₹600 / Subject</span>
+
+            </label>
+
+        </div>
+
+
+        <!-- ---------- PUC SUBJECTS ---------- -->
+
+        <div class="subject-category">
+            <h3>PUC Subjects</h3>
+            <small>Commerce</small>
+        </div>
+
+        <div class="subject-grid">
+
+            <label class="subject-card">
+
+                <input type="checkbox"
+                       name="subject"
+                       value="Accountancy (PUC)"
+                       form="admissionForm">
+
+                <div class="subject-icon">📒</div>
+
+                <h3>Accountancy</h3>
+
+                <p>Master journals, ledgers, final accounts and financial statements.</p>
+
+                <span class="subject-price">₹600 / Subject</span>
+
+            </label>
+
+
+            <label class="subject-card">
+
+                <input type="checkbox"
+                       name="subject"
+                       value="Business Studies (PUC)"
+                       form="admissionForm">
+
+                <div class="subject-icon">💼</div>
+
+                <h3>Business Studies</h3>
+
+                <p>Learn management principles, marketing and business environment.</p>
+
+                <span class="subject-price">₹600 / Subject</span>
+
+            </label>
+
+
+            <label class="subject-card">
+
+                <input type="checkbox"
+                       name="subject"
+                       value="Economics (PUC)"
+                       form="admissionForm">
+
+                <div class="subject-icon">📈</div>
+
+                <h3>Economics</h3>
+
+                <p>Understand demand, supply, national income and economic policy.</p>
+
+                <span class="subject-price">₹600 / Subject</span>
+
+            </label>
+
+
+            <label class="subject-card">
+
+                <input type="checkbox"
+                       name="subject"
+                       value="History (PUC)"
+                       form="admissionForm">
+
+                <div class="subject-icon">🏛</div>
+
+                <h3>History</h3>
+
+                <p>Explore the events, people and movements that shaped the world.</p>
+
+                <span class="subject-price">₹600 / Subject</span>
+
+            </label>
+
+
+            <label class="subject-card">
+
+                <input type="checkbox"
+                       name="subject"
+                       value="Kannada (PUC)"
+                       form="admissionForm">
+
+                <div class="subject-icon">ಕ</div>
+
+                <h3>Kannada</h3>
+
+                <p>Strengthen PUC Kannada literature, grammar and writing skills.</p>
+
+                <span class="subject-price">₹600 / Subject</span>
+
+            </label>
+
+
+            <label class="subject-card">
+
+                <input type="checkbox"
+                       name="subject"
+                       value="English (PUC)"
+                       form="admissionForm">
+
+                <div class="subject-icon">A+</div>
+
+                <h3>English</h3>
+
+                <p>Improve PUC English literature, grammar and communication.</p>
 
                 <span class="subject-price">₹600 / Subject</span>
 
@@ -1763,6 +2105,38 @@ footer .copyright {
                     >
 
 
+                    <label class="form-label" for="studentClass">
+                        Class / Grade
+                    </label>
+
+                    <select
+                        class="form-input form-select"
+                        id="studentClass"
+                        name="student_class"
+                        required
+                    >
+                        <option value="" selected disabled>Select your class</option>
+
+                        <optgroup label="School">
+                            <option value="Class 1">Class 1</option>
+                            <option value="Class 2">Class 2</option>
+                            <option value="Class 3">Class 3</option>
+                            <option value="Class 4">Class 4</option>
+                            <option value="Class 5">Class 5</option>
+                            <option value="Class 6">Class 6</option>
+                            <option value="Class 7">Class 7</option>
+                            <option value="Class 8">Class 8</option>
+                            <option value="Class 9">Class 9</option>
+                            <option value="Class 10">Class 10</option>
+                        </optgroup>
+
+                        <optgroup label="PUC">
+                            <option value="1st PUC">1st PUC</option>
+                            <option value="2nd PUC">2nd PUC</option>
+                        </optgroup>
+                    </select>
+
+
                     <!-- FEE SUMMARY -->
 
                     <div class="fee-summary">
@@ -1775,6 +2149,10 @@ footer .copyright {
 
                             <strong id="count">0</strong>
 
+                        </div>
+
+                        <div class="fee-chosen" id="chosenList" aria-live="polite">
+                            No subjects selected yet.
                         </div>
 
                         <div class="fee-row">
@@ -1882,6 +2260,66 @@ footer .copyright {
 
 
 <!-- =====================================
+     CONTACT POPUP
+===================================== -->
+
+<div class="contact-modal" id="contactModal">
+
+    <div class="contact-dialog"
+         role="dialog"
+         aria-modal="true"
+         aria-labelledby="contactTitle">
+
+        <button type="button"
+                class="contact-close"
+                id="contactClose"
+                aria-label="Close contact options">✕</button>
+
+        <h3 id="contactTitle">Talk with Your Tutor</h3>
+
+        <p class="contact-sub">Choose how you'd like to get in touch.</p>
+
+        <div class="contact-options">
+
+            <a class="contact-option" id="callLink" href="#">
+                <span class="contact-option-icon">📞</span>
+                <span>
+                    <strong>Call Us</strong>
+                    <small>Speak directly with your tutor</small>
+                </span>
+                <span class="contact-option-arrow">→</span>
+            </a>
+
+            <a class="contact-option"
+               id="whatsappLink"
+               href="#"
+               target="_blank"
+               rel="noopener noreferrer">
+                <span class="contact-option-icon">💬</span>
+                <span>
+                    <strong>WhatsApp Us</strong>
+                    <small>Chat with us on WhatsApp</small>
+                </span>
+                <span class="contact-option-arrow">→</span>
+            </a>
+
+            <a class="contact-option" id="emailLink" href="#">
+                <span class="contact-option-icon">✉️</span>
+                <span>
+                    <strong>Email Us</strong>
+                    <small>Send us your questions</small>
+                </span>
+                <span class="contact-option-arrow">→</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================
      JAVASCRIPT
 ===================================== -->
 
@@ -1971,6 +2409,8 @@ const countElement = document.getElementById("count");
 
 const totalElement = document.getElementById("total");
 
+const chosenList = document.getElementById("chosenList");
+
 const PRICE_PER_SUBJECT = 600;
 
 
@@ -1985,7 +2425,7 @@ function getSelectedSubjects() {
 }
 
 
-/* Calculate fees */
+/* Calculate fees and refresh summary */
 
 function updateFee() {
 
@@ -1999,6 +2439,24 @@ function updateFee() {
 
     totalElement.textContent =
         total.toLocaleString("en-IN");
+
+    /* Show chosen subjects in the summary */
+
+    if (count === 0) {
+
+        chosenList.textContent = "No subjects selected yet.";
+
+    } else {
+
+        chosenList.innerHTML = "";
+
+        const label = document.createElement("strong");
+
+        label.textContent = selected.join(", ");
+
+        chosenList.appendChild(label);
+
+    }
 
 }
 
@@ -2061,6 +2519,8 @@ admissionForm.addEventListener("submit", async function(event) {
 
     const phone = document.getElementById("phone").value.trim();
 
+    const studentClass = document.getElementById("studentClass").value;
+
 
     /* Calculate total */
 
@@ -2077,7 +2537,9 @@ admissionForm.addEventListener("submit", async function(event) {
 
         student_phone: phone,
 
-        subjects: selected.join(", "),
+        student_class: studentClass,
+
+        subjects: selected.join(", ") + " | Class: " + studentClass,
 
         subject_count: selected.length,
 
@@ -2170,6 +2632,102 @@ document.getElementById("year").textContent =
 ===================================== */
 
 updateFee();
+
+
+/* =====================================
+   CONTACT POPUP (Call / WhatsApp / Email)
+===================================== */
+
+/*
+   ADD THE CLIENT'S CONTACT DETAILS HERE:
+
+   CALL_NUMBER      -> country code + number, digits only. Example: 919876543210
+   WHATSAPP_NUMBER  -> country code + number, digits only. Example: 919876543210
+   CONTACT_EMAIL    -> the client's email address
+*/
+
+const CALL_NUMBER = "91XXXXXXXXXX";
+
+const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+
+const CONTACT_EMAIL = "your-email@example.com";
+
+
+/* Set the links */
+
+document.getElementById("callLink").href =
+    "tel:+" + CALL_NUMBER;
+
+document.getElementById("whatsappLink").href =
+    "https://wa.me/" + WHATSAPP_NUMBER +
+    "?text=" + encodeURIComponent(
+        "Hello Akash, I would like to know more about your tutoring."
+    );
+
+document.getElementById("emailLink").href =
+    "mailto:" + CONTACT_EMAIL +
+    "?subject=" + encodeURIComponent("Tutoring Enquiry") +
+    "&body=" + encodeURIComponent(
+        "Hello Akash,\n\nI would like to know more about your tutoring.\n"
+    );
+
+
+/* Open / close the popup */
+
+const contactModal = document.getElementById("contactModal");
+
+const contactBtn = document.getElementById("contactBtn");
+
+const contactClose = document.getElementById("contactClose");
+
+
+function openContact() {
+
+    contactModal.classList.add("open");
+
+    document.body.style.overflow = "hidden";
+
+    contactClose.focus();
+
+}
+
+
+function closeContact() {
+
+    contactModal.classList.remove("open");
+
+    document.body.style.overflow = "";
+
+    contactBtn.focus();
+
+}
+
+
+contactBtn.addEventListener("click", openContact);
+
+contactClose.addEventListener("click", closeContact);
+
+
+/* Close when clicking the dark background */
+
+contactModal.addEventListener("click", function(event) {
+
+    if (event.target === contactModal) {
+        closeContact();
+    }
+
+});
+
+
+/* Close with the Escape key */
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape" && contactModal.classList.contains("open")) {
+        closeContact();
+    }
+
+});
 
 </script>
 
