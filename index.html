@@ -881,6 +881,19 @@ header {
     line-height: 1.7;
 }
 
+.fee-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 3px 0;
+}
+
+.fee-line b {
+    color: var(--gold);
+    font-weight: 700;
+    white-space: nowrap;
+}
+
 .fee-chosen strong {
     color: var(--gold);
     font-weight: 700;
@@ -954,7 +967,7 @@ header {
 
 .closing-section p {
     max-width: 650px;
-    margin: 0 auto 30px;
+    margin: 0 auto;
     color: #d5ddec;
     font-size: 14px;
     line-height: 1.9;
@@ -1533,8 +1546,8 @@ footer .copyright {
                 <h3>Affordable Fees</h3>
 
                 <p>
-                    Accessible learning at just
-                    ₹600 per subject.
+                    Accessible learning starting at just
+                    ₹500 per subject.
                 </p>
 
             </div>
@@ -1736,7 +1749,7 @@ footer .copyright {
 
                 <input type="checkbox"
                        name="subject"
-                       value="Mathematics"
+                       value="Mathematics" data-price="700"
                        form="admissionForm">
 
                 <div class="subject-icon">∑</div>
@@ -1745,7 +1758,7 @@ footer .copyright {
 
                 <p>Strengthen logical and problem-solving skills.</p>
 
-                <span class="subject-price">₹600 / Subject</span>
+                <span class="subject-price">₹700 / Subject</span>
 
             </label>
 
@@ -1754,7 +1767,7 @@ footer .copyright {
 
                 <input type="checkbox"
                        name="subject"
-                       value="Science"
+                       value="Science" data-price="700"
                        form="admissionForm">
 
                 <div class="subject-icon">⚛</div>
@@ -1763,7 +1776,7 @@ footer .copyright {
 
                 <p>Understand scientific concepts and principles.</p>
 
-                <span class="subject-price">₹600 / Subject</span>
+                <span class="subject-price">₹700 / Subject</span>
 
             </label>
 
@@ -1772,7 +1785,7 @@ footer .copyright {
 
                 <input type="checkbox"
                        name="subject"
-                       value="English"
+                       value="English" data-price="500"
                        form="admissionForm">
 
                 <div class="subject-icon">A+</div>
@@ -1781,7 +1794,7 @@ footer .copyright {
 
                 <p>Improve language, grammar and communication.</p>
 
-                <span class="subject-price">₹600 / Subject</span>
+                <span class="subject-price">₹500 / Subject</span>
 
             </label>
 
@@ -1790,7 +1803,7 @@ footer .copyright {
 
                 <input type="checkbox"
                        name="subject"
-                       value="Social Studies"
+                       value="Social Studies" data-price="600"
                        form="admissionForm">
 
                 <div class="subject-icon">🌍</div>
@@ -1808,7 +1821,7 @@ footer .copyright {
 
                 <input type="checkbox"
                        name="subject"
-                       value="Kannada"
+                       value="Kannada" data-price="500"
                        form="admissionForm">
 
                 <div class="subject-icon">ಕ</div>
@@ -1817,7 +1830,7 @@ footer .copyright {
 
                 <p>Develop Kannada language knowledge.</p>
 
-                <span class="subject-price">₹600 / Subject</span>
+                <span class="subject-price">₹500 / Subject</span>
 
             </label>
 
@@ -1826,7 +1839,7 @@ footer .copyright {
 
                 <input type="checkbox"
                        name="subject"
-                       value="Hindi"
+                       value="Hindi" data-price="600"
                        form="admissionForm">
 
                 <div class="subject-icon">अ</div>
@@ -1855,7 +1868,7 @@ footer .copyright {
 
                 <input type="checkbox"
                        name="subject"
-                       value="Accountancy (PUC)"
+                       value="Accountancy (PUC)" data-price="600"
                        form="admissionForm">
 
                 <div class="subject-icon">📒</div>
@@ -1873,7 +1886,7 @@ footer .copyright {
 
                 <input type="checkbox"
                        name="subject"
-                       value="Business Studies (PUC)"
+                       value="Business Studies (PUC)" data-price="600"
                        form="admissionForm">
 
                 <div class="subject-icon">💼</div>
@@ -1891,7 +1904,7 @@ footer .copyright {
 
                 <input type="checkbox"
                        name="subject"
-                       value="Economics (PUC)"
+                       value="Economics (PUC)" data-price="600"
                        form="admissionForm">
 
                 <div class="subject-icon">📈</div>
@@ -1909,7 +1922,7 @@ footer .copyright {
 
                 <input type="checkbox"
                        name="subject"
-                       value="History (PUC)"
+                       value="History (PUC)" data-price="600"
                        form="admissionForm">
 
                 <div class="subject-icon">🏛</div>
@@ -1927,7 +1940,7 @@ footer .copyright {
 
                 <input type="checkbox"
                        name="subject"
-                       value="Kannada (PUC)"
+                       value="Kannada (PUC)" data-price="600"
                        form="admissionForm">
 
                 <div class="subject-icon">ಕ</div>
@@ -1945,7 +1958,7 @@ footer .copyright {
 
                 <input type="checkbox"
                        name="subject"
-                       value="English (PUC)"
+                       value="English (PUC)" data-price="600"
                        form="admissionForm">
 
                 <div class="subject-icon">A+</div>
@@ -2155,14 +2168,6 @@ footer .copyright {
                             No subjects selected yet.
                         </div>
 
-                        <div class="fee-row">
-
-                            <span>Price Per Subject</span>
-
-                            <strong>₹600</strong>
-
-                        </div>
-
                         <div class="fee-divider"></div>
 
                         <div class="fee-total-label">
@@ -2226,11 +2231,6 @@ footer .copyright {
         engaging and effective. Every student
         deserves an opportunity to learn and succeed.
     </p>
-
-    <a href="#admission" class="btn">
-        Apply Now
-        <span class="btn-arrow">→</span>
-    </a>
 
 </section>
 
@@ -2411,7 +2411,15 @@ const totalElement = document.getElementById("total");
 
 const chosenList = document.getElementById("chosenList");
 
-const PRICE_PER_SUBJECT = 600;
+/* Each subject's price comes from its data-price attribute in the HTML */
+
+function getTotalFee() {
+
+    return [...subjectBoxes]
+        .filter(box => box.checked)
+        .reduce((sum, box) => sum + Number(box.dataset.price), 0);
+
+}
 
 
 /* Get selected subjects */
@@ -2433,7 +2441,7 @@ function updateFee() {
 
     const count = selected.length;
 
-    const total = count * PRICE_PER_SUBJECT;
+    const total = getTotalFee();
 
     countElement.textContent = count;
 
@@ -2450,11 +2458,30 @@ function updateFee() {
 
         chosenList.innerHTML = "";
 
-        const label = document.createElement("strong");
+        [...subjectBoxes]
+            .filter(box => box.checked)
+            .forEach(box => {
 
-        label.textContent = selected.join(", ");
+                const line = document.createElement("div");
 
-        chosenList.appendChild(label);
+                line.className = "fee-line";
+
+                const subjectName = document.createElement("span");
+
+                subjectName.textContent = box.value;
+
+                const price = document.createElement("b");
+
+                price.textContent = "₹" + Number(box.dataset.price)
+                    .toLocaleString("en-IN");
+
+                line.appendChild(subjectName);
+
+                line.appendChild(price);
+
+                chosenList.appendChild(line);
+
+            });
 
     }
 
@@ -2524,7 +2551,7 @@ admissionForm.addEventListener("submit", async function(event) {
 
     /* Calculate total */
 
-    const total = selected.length * PRICE_PER_SUBJECT;
+    const total = getTotalFee();
 
 
     /* Prepare EmailJS parameters */
