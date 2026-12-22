@@ -1755,7 +1755,7 @@ header.scrolled{background:rgba(9,19,38,.92);box-shadow:0 10px 30px #00000030}
 
                 </div>
 
-                <!-- Opens the contact popup (Call / WhatsApp / Email) -->
+                <!-- Opens the email contact popup -->
                 <button type="button"
                         class="btn btn-dark"
                         id="contactBtn"
@@ -2362,32 +2362,9 @@ header.scrolled{background:rgba(9,19,38,.92);box-shadow:0 10px 30px #00000030}
 
         <h3 id="contactTitle">Talk with Your Tutor</h3>
 
-        <p class="contact-sub">Choose how you'd like to get in touch.</p>
+        <p class="contact-sub">Send your questions or tutoring enquiry by email.</p>
 
         <div class="contact-options">
-
-            <a class="contact-option" id="callLink" href="#">
-                <span class="contact-option-icon">📞</span>
-                <span>
-                    <strong>Call Us</strong>
-                    <small>Speak directly with your tutor</small>
-                </span>
-                <span class="contact-option-arrow">→</span>
-            </a>
-
-            <a class="contact-option"
-               id="whatsappLink"
-               href="#"
-               target="_blank"
-               rel="noopener noreferrer">
-                <span class="contact-option-icon">💬</span>
-                <span>
-                    <strong>WhatsApp Us</strong>
-                    <small>Chat with us on WhatsApp</small>
-                </span>
-                <span class="contact-option-arrow">→</span>
-            </a>
-
             <a class="contact-option" id="emailLink" href="#">
                 <span class="contact-option-icon">✉️</span>
                 <span>
@@ -2790,34 +2767,14 @@ updateFee();
 
 
 /* =====================================
-   CONTACT POPUP (Call / WhatsApp / Email)
+   EMAIL CONTACT POPUP
 ===================================== */
 
-/*
-   ADD THE CLIENT'S CONTACT DETAILS HERE:
-
-   CALL_NUMBER      -> country code + number, digits only. Example: 919876543210
-   WHATSAPP_NUMBER  -> country code + number, digits only. Example: 919876543210
-   CONTACT_EMAIL    -> the client's email address
-*/
-
-const CALL_NUMBER = "919632987160";
-
-const WHATSAPP_NUMBER = "919632987160";
-
+/* Email address used by the contact option. */
 const CONTACT_EMAIL = "cypherv775@gmail.com";
 
 
-/* Set the links */
-
-document.getElementById("callLink").href =
-    "tel:+" + CALL_NUMBER;
-
-document.getElementById("whatsappLink").href =
-    "https://wa.me/" + WHATSAPP_NUMBER +
-    "?text=" + encodeURIComponent(
-        "Hello Akash, I would like to know more about your tutoring."
-    );
+/* Set the email link. */
 
 document.getElementById("emailLink").href =
     "mailto:" + CONTACT_EMAIL +
