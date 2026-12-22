@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-8+e0i/T84d+QeB++0Pont/Okjvy4Ze9ZAZszl+j24SE=' https://cdn.jsdelivr.net/npm/@emailjs/; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com; connect-src https://api.emailjs.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-uatoCzl//6926GApEG3F1mP0CQTEsYUs5pK0f7htFS4=' https://cdn.jsdelivr.net/npm/@emailjs/; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com; connect-src https://api.emailjs.com; base-uri 'none'; form-action 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -11,6 +11,8 @@
 <meta name="description" content="Akash Badigera Personal Tutoring - Personalized education for school and PUC students, quality learning and affordable academic support. Admissions open.">
 
 <meta name="theme-color" content="#101d35">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -253,7 +255,7 @@ header {
             rgba(16,29,53,.89) 45%,
             rgba(16,29,53,.38) 100%
         ),
-        url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=2000&q=85');
+        url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=75');
 
     background-size: cover;
     background-position: center;
@@ -1017,121 +1019,6 @@ footer .copyright {
     font-size: 11px;
 }
 
-/* =====================================
-   CONTACT POPUP
-===================================== */
-
-.contact-modal {
-    position: fixed;
-    inset: 0;
-    z-index: 2000;
-    display: none;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-    background: rgba(9,19,38,.72);
-    backdrop-filter: blur(5px);
-}
-
-.contact-modal.open {
-    display: flex;
-    animation: fadeIn .25s ease both;
-}
-
-.contact-dialog {
-    position: relative;
-    width: min(420px, 100%);
-    background: white;
-    border-radius: 14px;
-    padding: 38px 30px 30px;
-    box-shadow: 0 30px 70px #00000040;
-    animation: fadeUp .3s ease both;
-}
-
-.contact-close {
-    position: absolute;
-    top: 14px;
-    right: 14px;
-    width: 36px;
-    height: 36px;
-    border: none;
-    border-radius: 50%;
-    background: var(--light);
-    color: var(--navy);
-    font-size: 17px;
-    cursor: pointer;
-    transition: .2s;
-}
-
-.contact-close:hover {
-    background: #f1e8d7;
-}
-
-.contact-dialog h3 {
-    font-family: 'Playfair Display', serif;
-    color: var(--navy);
-    font-size: 26px;
-    margin-bottom: 5px;
-}
-
-.contact-sub {
-    color: var(--muted);
-    font-size: 13px;
-    margin-bottom: 24px;
-}
-
-.contact-options {
-    display: grid;
-    gap: 12px;
-}
-
-.contact-option {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    padding: 15px 17px;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    color: var(--navy);
-    transition: .25s ease;
-}
-
-.contact-option:hover {
-    border-color: var(--gold);
-    background: #fcfaf5;
-    transform: translateY(-2px);
-    box-shadow: var(--shadow);
-}
-
-.contact-option-icon {
-    width: 46px;
-    height: 46px;
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    background: #f3ead7;
-    font-size: 21px;
-}
-
-.contact-option strong {
-    display: block;
-    font-size: 15px;
-}
-
-.contact-option small {
-    display: block;
-    color: var(--muted);
-    font-size: 12px;
-}
-
-.contact-option-arrow {
-    margin-left: auto;
-    color: var(--gold-dark);
-    font-size: 18px;
-}
-
 @keyframes fadeIn {
     from { opacity: 0; }
     to   { opacity: 1; }
@@ -1447,6 +1334,37 @@ header.scrolled{background:rgba(9,19,38,.92);box-shadow:0 10px 30px #00000030}
 }
 @media print{.fee-bar{display:none}.reveal{opacity:1;translate:none}}
 
+
+
+/* Premium polish, accessibility and rendering efficiency */
+:root {
+    --gold: #dfbd78;
+    --gold-dark: #a98243;
+    --shadow: 0 18px 55px rgba(16,29,53,.09);
+}
+html { scroll-behavior: smooth; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+.hero { isolation: isolate; }
+.hero::before { content:""; position:absolute; inset:0; pointer-events:none; background:radial-gradient(ellipse at 78% 18%,rgba(223,189,120,.13),transparent 34%); }
+.section-heading { margin-bottom: 62px; }
+.feature-card, .subject-card, .form-card, .admission-info { box-shadow: 0 8px 30px rgba(16,29,53,.035); }
+.feature-card, .subject-card { transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease; }
+.feature-card:hover, .subject-card:hover { transform: translateY(-4px); box-shadow: 0 16px 38px rgba(16,29,53,.10); }
+.btn { transition: background-color .2s ease, color .2s ease, box-shadow .2s ease, transform .2s ease; }
+.form-input { min-height: 48px; }
+.menu-toggle { border-radius: 8px; }
+.menu-toggle:focus-visible, .btn:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+@media (max-width: 760px) {
+    .section-heading { margin-bottom: 42px; }
+    .hero { background-position: 62% center; }
+    .fee-bar { bottom: max(12px, env(safe-area-inset-bottom)); }
+}
+@media (hover: none) { .feature-card:hover, .subject-card:hover, .btn:hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto !important; }
+    .reveal { opacity: 1 !important; translate: none !important; }
+}
+
 </style>
 </head>
 
@@ -1754,17 +1672,7 @@ header.scrolled{background:rgba(9,19,38,.92);box-shadow:0 10px 30px #00000030}
                     </div>
 
                 </div>
-
-                <!-- Opens the email contact popup -->
-                <button type="button"
-                        class="btn btn-dark"
-                        id="contactBtn"
-                        aria-haspopup="dialog">
-                    Talk with Your Tutor
-                    <span class="btn-arrow">→</span>
-                </button>
-
-            </div>
+</div>
 
         </div>
 
@@ -2345,43 +2253,6 @@ header.scrolled{background:rgba(9,19,38,.92);box-shadow:0 10px 30px #00000030}
 
 
 <!-- =====================================
-     CONTACT POPUP
-===================================== -->
-
-<div class="contact-modal" id="contactModal">
-
-    <div class="contact-dialog"
-         role="dialog"
-         aria-modal="true"
-         aria-labelledby="contactTitle">
-
-        <button type="button"
-                class="contact-close"
-                id="contactClose"
-                aria-label="Close contact options">✕</button>
-
-        <h3 id="contactTitle">Talk with Your Tutor</h3>
-
-        <p class="contact-sub">Send your questions or tutoring enquiry by email.</p>
-
-        <div class="contact-options">
-            <a class="contact-option" id="emailLink" href="#">
-                <span class="contact-option-icon">✉️</span>
-                <span>
-                    <strong>Email Us</strong>
-                    <small>Send us your questions</small>
-                </span>
-                <span class="contact-option-arrow">→</span>
-            </a>
-
-        </div>
-
-    </div>
-
-</div>
-
-
-<!-- =====================================
      JAVASCRIPT
 ===================================== -->
 
@@ -2440,8 +2311,7 @@ menuToggle.addEventListener("click", function() {
 });
 
 
-/* Close menu when a navigation link is clicked */
-
+/* Close the mobile menu after navigation and support Escape. */
 navLinks.querySelectorAll("a").forEach(link => {
 
     link.addEventListener("click", function() {
@@ -2459,6 +2329,15 @@ navLinks.querySelectorAll("a").forEach(link => {
 
     });
 
+});
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape" && navLinks.classList.contains("active")) {
+        navLinks.classList.remove("active");
+        menuToggle.textContent = "☰";
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation menu");
+        menuToggle.focus();
+    }
 });
 
 
@@ -2556,9 +2435,10 @@ function updateFee() {
 /* Listen for checkbox changes */
 
 subjectBoxes.forEach(box => {
-
-    box.addEventListener("change", updateFee);
-
+    box.addEventListener("change", function() {
+        updateFee();
+        updateBar();
+    });
 });
 
 
@@ -2584,6 +2464,9 @@ admissionForm.addEventListener("submit", async function(event) {
 
     event.preventDefault();
 
+
+    /* Let the browser enforce required fields and input types. */
+    if (!admissionForm.reportValidity()) return;
 
     /* Get selected subjects */
 
@@ -2690,9 +2573,13 @@ admissionForm.addEventListener("submit", async function(event) {
 
     try {
 
+        if (!window.emailjs || typeof window.emailjs.send !== "function") {
+            throw new Error("The application service is temporarily unavailable.");
+        }
+
         /* Send application email */
 
-        await emailjs.send(
+        await window.emailjs.send(
             EMAILJS_SERVICE_ID,
             EMAILJS_TEMPLATE_ID,
             params
@@ -2743,8 +2630,7 @@ admissionForm.addEventListener("submit", async function(event) {
 
         submitButton.disabled = false;
 
-        submitButton.innerHTML =
-            'Submit Application <span class="btn-arrow">→</span>';
+        submitButton.textContent = "Submit Application →";
 
     }
 
@@ -2767,81 +2653,6 @@ updateFee();
 
 
 /* =====================================
-   EMAIL CONTACT POPUP
-===================================== */
-
-/* Email address used by the contact option. */
-const CONTACT_EMAIL = "cypherv775@gmail.com";
-
-
-/* Set the email link. */
-
-document.getElementById("emailLink").href =
-    "mailto:" + CONTACT_EMAIL +
-    "?subject=" + encodeURIComponent("Tutoring Enquiry") +
-    "&body=" + encodeURIComponent(
-        "Hello Akash,\n\nI would like to know more about your tutoring.\n"
-    );
-
-
-/* Open / close the popup */
-
-const contactModal = document.getElementById("contactModal");
-
-const contactBtn = document.getElementById("contactBtn");
-
-const contactClose = document.getElementById("contactClose");
-
-
-function openContact() {
-
-    contactModal.classList.add("open");
-
-    document.body.style.overflow = "hidden";
-
-    contactClose.focus();
-
-}
-
-
-function closeContact() {
-
-    contactModal.classList.remove("open");
-
-    document.body.style.overflow = "";
-
-    contactBtn.focus();
-
-}
-
-
-contactBtn.addEventListener("click", openContact);
-
-contactClose.addEventListener("click", closeContact);
-
-
-/* Close when clicking the dark background */
-
-contactModal.addEventListener("click", function(event) {
-
-    if (event.target === contactModal) {
-        closeContact();
-    }
-
-});
-
-
-/* Close with the Escape key */
-
-document.addEventListener("keydown", function(event) {
-
-    if (event.key === "Escape" && contactModal.classList.contains("open")) {
-        closeContact();
-    }
-
-});
-
-/* =====================================
    PREMIUM FINISH
 ===================================== */
 const feeBar = document.getElementById("feeBar");
@@ -2853,8 +2664,7 @@ function updateBar() {
     document.getElementById("barTotal").textContent = "₹" + getTotalFee().toLocaleString("en-IN");
     feeBar.classList.toggle("show", n > 0 && !formInView);
 }
-subjectBoxes.forEach(box => box.addEventListener("change", updateBar));
-admissionForm.addEventListener("reset", () => setTimeout(updateBar));
+admissionForm.addEventListener("reset", () => setTimeout(() => { updateFee(); updateBar(); }, 0));
 updateBar();
 
 window.addEventListener("scroll", () =>
